@@ -4,5 +4,5 @@
 /**
  * 
  */
-module tratamento_excecoes {
+module Tratamento_Excecoes {
 }
